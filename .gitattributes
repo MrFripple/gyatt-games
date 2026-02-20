@@ -1,0 +1,25 @@
+# Normalize line endings to LF on commit, regardless of OS
+* text=auto eol=lf
+
+# Explicitly mark binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.mp3 binary
+*.mp4 binary
+*.webm binary
+
+# Keep shell scripts LF even on Windows checkout
+*.sh text eol=lf
+
+# Keep batch files CRLF even on Mac
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

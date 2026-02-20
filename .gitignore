@@ -1,0 +1,11 @@
+# Roblox binary files (large, use rbxlx for version control)
+*.rbxl
+*.rbxlx
+*.rbxm
+
+# OS
+.DS_Store
+
+# Node
+node_modules/
+.claude/
